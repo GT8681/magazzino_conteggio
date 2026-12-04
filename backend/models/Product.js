@@ -24,7 +24,7 @@ const productSchema = new mongoose.Schema({
   unit: {
     type: String,
     required: false,
-    enum: ['pz', 'lt', 'Tanica', 'flacone', 'scatola', 'rotolo'],
+    enum: ['pz', 'lt', 'Tanica', 'Flacone', 'scatola', 'rotolo'],
     default: 'flacone'
   },
   quantity: {
