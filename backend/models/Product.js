@@ -13,7 +13,6 @@ const productSchema = new mongoose.Schema({
   },
   sku: {
     type: String,
-    unique: true,
     sparse: true, // Permette di lasciarlo vuoto se non tutti i prodotti hanno un codice
     trim: true
   },
@@ -24,9 +23,9 @@ const productSchema = new mongoose.Schema({
   },
   unit: {
     type: String,
-    required: true,
+    required: false,
     enum: ['pz', 'lt', 'Tanica', 'flacone', 'scatola', 'rotolo'],
-    default: 'pz'
+    default: 'flacone'
   },
   quantity: {
     type: Number,
